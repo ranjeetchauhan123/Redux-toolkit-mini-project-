@@ -1,0 +1,141 @@
+header {
+    background: rgb(228, 219, 219);
+    color: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+header nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header nav a:hover {
+    color: #e7337e;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    width: 200px;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.01);
+}
+.card img {
+    width: 50%;
+    border-radius: 10px;
+}
+.card button {
+    padding: 8px 30px;
+    background:#034936;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background:#6e1d3f;
+}
+span{
+    color: red;
+    font-size: 13px;
+    position: absolute;
+    margin-top: -8px;
+    margin-left: -3px;
+    font-weight: bold;
+}
+.cart-container {
+    width: 80%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+.cart-header h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #333;
+    font-weight: bold;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    margin-bottom: 15px;
+    border: 1px solid #e3e3e3;
+}
+.cart-item:hover {
+    background: #eef2ff;
+    transition: 0.3s ease-in-out;
+}
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.item-info img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.item-details h4 {
+    font-size: 18px;
+    margin: 0;
+    color: #222;
+}
+.item-details p {
+    margin: 4px 0;
+    color: #666;
+    font-size: 14px;
+}
+.item-actions {
+    text-align: right;
+}
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #004aad;
+}
+.quantity input{
+    width: 30px;
+}
+button {
+    padding: 12px 20px;
+    background: #ff4d4d;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 600;
+}
+button:hover {
+    background: #e60000;
+}
