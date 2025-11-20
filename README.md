@@ -1,16 +1,32 @@
-# React + Vite
+# React Redux Toolkit — MyStore (E-commerce Demo)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Simple e-commerce demo built with React + Vite + Redux Toolkit.**  
+Is project mein products API se fetch hote hain, user products ko cart mein add/remove kar sakta hai, quantity manage kar sakta hai, aur order place karne par cart clear ho jata hai (localStorage + Redux).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Product listing fetched from `https://dummyjson.com/products` using `createAsyncThunk`
+- Add to Cart (Redux Toolkit slice)
+- Remove item from cart
+- Quantity per item (local state inside CartList)
+- Cart persisted in `localStorage`
+- Place Order (clears Redux state & localStorage)
+- Clean responsive UI for cart list
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧰 Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (with function components + hooks)
+- Vite (dev tooling)
+- Redux Toolkit (`@reduxjs/toolkit`)
+- React Redux (`react-redux`)
+- Fetch API (for dummyjson)
+- Plain CSS (you can swap for Tailwind / SCSS if desired)
+
+---
+
+## 📁 Project Structure (suggested / typical)
+
