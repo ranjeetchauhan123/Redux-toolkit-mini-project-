@@ -27,6 +27,7 @@ Is project mein products API se fetch hote hain, user products ko cart mein add/
 - Plain CSS (you can swap for Tailwind / SCSS if desired)
 
 ---
+Live :  https://redux-toolkit-mini-project-4b0f2w2dn-ranjeet-chauans-projects.vercel.app/
 
 ## 📁 Project Structure (suggested / typical)
 
